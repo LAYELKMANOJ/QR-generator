@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>QR Studio | Modern QR Code Generator</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- QR Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+
+<body>
+
+    <!-- Animated Background -->
+    <div class="background">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <!-- Theme Toggle -->
+    <button id="theme-toggle">
+        <i class="fa-solid fa-moon"></i>
+    </button>
+
+    <!-- Main Container -->
+    <main class="container">
+
+        <!-- Header -->
+        <header>
+
+            <div class="logo">
+                <i class="fa-solid fa-qrcode"></i>
+                <h1>QR Studio</h1>
+            </div>
+
+            <p>
+                Create beautiful QR Codes for URLs, text, emails and more.
+            </p>
+
+        </header>
+
+        <!-- Input Card -->
+        <section class="card">
+
+            <div class="input-group">
+                <label>
+                    <i class="fa-solid fa-link"></i>
+                    Enter Text or URL
+                </label>
+
+                <input
+                    type="text"
+                    id="qr-input"
+                    placeholder="https://example.com">
+            </div>
+
+            <div class="row">
+
+                <div class="input-group">
+
+                    <label>
+                        <i class="fa-solid fa-expand"></i>
+                        QR Size
+                    </label>
+
+                    <select id="qr-size">
+                        <option value="150">150 x 150</option>
+                        <option value="200" selected>200 x 200</option>
+                        <option value="250">250 x 250</option>
+                        <option value="300">300 x 300</option>
+                    </select>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>
+                        <i class="fa-solid fa-palette"></i>
+                        QR Color
+                    </label>
+
+                    <input type="color" id="qr-color" value="#000000">
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>
+                        <i class="fa-solid fa-fill-drip"></i>
+                        Background
+                    </label>
+
+                    <input type="color" id="bg-color" value="#ffffff">
+
+                </div>
+
+            </div>
+
+            <!-- Buttons -->
+            <div class="buttons">
+
+                <button id="generate-btn" class="primary-btn">
+                    <i class="fa-solid fa-bolt"></i>
+                    Generate
+                </button>
+
+                <button id="copy-btn" class="secondary-btn">
+                    <i class="fa-solid fa-copy"></i>
+                    Copy
+                </button>
+
+                <button id="clear-btn" class="secondary-btn">
+                    <i class="fa-solid fa-trash"></i>
+                    Clear
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- QR Output -->
+        <section class="card output-card">
+
+            <h2>
+                <i class="fa-solid fa-qrcode"></i>
+                Your QR Code
+            </h2>
+
+            <div id="qr-code"></div>
+
+            <button id="download-btn">
+                <i class="fa-solid fa-download"></i>
+                Download PNG
+            </button>
+
+        </section>
+
+        <!-- Recent History -->
+        <section class="card history">
+
+            <h2>
+                <i class="fa-solid fa-clock-rotate-left"></i>
+                Recent QR History
+            </h2>
+
+            <ul id="history-list">
+                <li>No QR Codes Generated Yet</li>
+            </ul>
+
+        </section>
+
+    </main>
+
+    <!-- Toast Notification -->
+    <div id="toast">
+        QR Code Generated Successfully!
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            Designed with ❤️ using HTML, CSS & JavaScript
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
