@@ -1,7 +1,7 @@
 # QR Code Generator
 
 A responsive QR Code Generator built using HTML, CSS, and JavaScript.
-
+ 
 ## Features
 
 - Generate QR Codes instantly
