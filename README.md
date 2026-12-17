@@ -15,9 +15,10 @@ A responsive QR Code Generator built using HTML, CSS, and JavaScript.
 - HTML5
 - CSS3
 - JavaScript
-- QRCode API
+- QRCode API hi
+- 
 
-## How to Run
+## How to Run 
 
 1. Clone this repository
 2. Open index.html in your browser
