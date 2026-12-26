@@ -5,7 +5,7 @@ A responsive QR Code Generator built using HTML, CSS, and JavaScript.
 ## Features
   
 - Generate QR Codes instantly
-- Download QR Code as PNG
+- Download QR Code as PNG 
 - Dark & Light Theme
 - Responsive UI
 - Clean Design
